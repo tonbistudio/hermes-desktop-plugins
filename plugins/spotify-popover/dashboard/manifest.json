@@ -1,0 +1,7 @@
+{
+  "name": "spotify-popover",
+  "label": "Spotify Popover",
+  "description": "Spotify Connect search and playback bridge for the Desktop status bar.",
+  "version": "1.0.0",
+  "api": "plugin_api.py"
+}

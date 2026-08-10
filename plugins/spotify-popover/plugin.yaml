@@ -1,0 +1,5 @@
+name: spotify-popover
+version: "1.0.0"
+description: "Spotify Connect bridge for the Hermes Desktop Spotify popover."
+author: local
+kind: backend

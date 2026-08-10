@@ -1,0 +1,34 @@
+# Secrets and local configuration
+.env
+.env.*
+*.token
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Local media and emulator data
+*.sfc
+*.smc
+*.fig
+*.swc
+*.bsx
+*.srm
+*.state
+roms/
+saves/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
