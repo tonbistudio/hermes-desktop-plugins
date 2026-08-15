@@ -1,0 +1,8 @@
+{
+  "name": "hermes-proxy",
+  "label": "Hermes Proxy",
+  "description": "独立 mihomo 代理内核管理 — 节点切换/延迟测试/流量可视化/Hermes 走代理开关",
+  "icon": "Globe",
+  "version": "1.0.0",
+  "api": "plugin_api.py"
+}
