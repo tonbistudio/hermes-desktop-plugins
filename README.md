@@ -13,6 +13,8 @@ Each plugin is plain ESM JavaScript loaded by Hermes at runtime—there is no bu
 | [Spotify Popover](plugins/spotify-popover) | Bottom status-bar popover | Spotify Connect search and transport controls, cover art, and current-track status. | Hermes Spotify auth + backend bridge |
 | [SNES Emulator](plugins/snes-emulator) | Route + sidebar + status bar | Runs a user-selected local SNES ROM in an embedded EmulatorJS/snes9x session. | EmulatorJS CDN; a legally obtained ROM |
 | [Slides Presenter](plugins/slides-presenter) | Route + sidebar + status bar | Generic in-Hermes presenter for user-selected standalone HTML slide decks. | Hermes Desktop |
+| [Hermes Proxy](plugins/hermes-proxy) | Pane + route + keybind + backend | Independent mihomo core manager: node switching, latency/speed tests, live traffic graph, subscription manager, network modes, smart AI-API node picker, and a safe "route Hermes via proxy" toggle with self-healing. | verge-mihomo.exe (Clash Verge install) |
+| [Usage Monitor](plugins/usage-monitor) | Pane + route + keybind | AI usage monitoring: token consumption, cost (USD/CNY), cache-hit rate, per-provider breakdown. | Hermes Desktop |
 
 ## Install a desktop-only plugin
 
